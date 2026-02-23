@@ -1,0 +1,404 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    
+}
+.container{
+    display: flex;
+    background-color: beige;
+    width: auto;
+    height: 50px;
+    padding: 10px;
+    justify-content: space-around;
+    justify-items: center;
+    
+}
+img{
+    width: 20px;
+}
+.item{
+    display: flex;
+   gap: 1rem;
+}
+.item a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+.top a{
+    background-color: orange;
+    width: 100px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+
+.hero{
+    background-color: antiquewhite;
+    width: auto;
+    height: 400px;
+    display:flex;
+    justify-items:center;
+    text-align:center;
+
+}
+.hero img{
+    width: 500px;
+    border-radius: 10px;
+    margin: 60px;
+}
+h3{
+    color: orange;
+    padding: 80px 0px 0px 0px;
+    text-align: justify;
+    
+}
+h4{
+    font-size: 30px;
+    width: 30%;
+    text-align: justify;
+    padding: 5px;
+}
+p{
+    width: 50%;
+    padding: 10px;
+    text-align: justify;
+}
+
+.order{
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+    width: 50%;
+    
+}
+.order a:hover{
+    color: rgb(158, 130, 79);
+}
+.order-text1 a{
+    text-decoration: none;
+    background-color: orange;
+    padding: 10px;
+     color: #fff;
+     border-radius: 5px;
+     font-weight: 600;
+     
+}
+.order-text2 a{
+    text-decoration: none;
+    background-color: #fff;
+    padding: 10px;
+    color: orange;
+    border: orange 2px solid;
+    border-radius: 5px;
+    font-weight: 400;
+    
+}
+.snack{
+    background-color: cornsilk;
+    width: auto;
+    height: 500px;
+    padding: 30px;
+    justify-content: center;
+    justify-items: center;
+    
+}
+.samosa{
+    display: flex;
+}
+.showcase h1{
+  padding: 10px 0px 0px 0px;
+  width: 100%;
+  text-align: center;
+}
+.showcase p{
+    text-align: center;
+    width: 500px;
+}
+.puff-puff{
+    background-color: #fff;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px; 
+    margin: 10px;
+    
+}
+.puff-puff img{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.puff-puff h1{
+    font-size: 18px;
+    padding: 5px;
+}
+.golden{
+    display: flex;
+    
+}
+.golden p{
+    color: orange;
+}
+.soft{
+    width: 400px;
+}
+.spring{
+    background-color: #fff;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.spring img{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.fresh{
+    display: flex;
+}
+.fresh h1{
+    font-size: 18px;
+    padding: 5px;
+}
+.fresh p{
+    color: orange;
+}
+.crunchy{
+    width: 400px;
+}
+.beef{
+    background-color: #fff;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.beef img{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.roll{
+    display: flex;
+}
+.roll h1{
+    font-size: 18px;
+    padding: 5px;
+}
+.roll p{
+    color: orange;
+}
+.meat{
+    width: 400px;
+}
+.locate{
+    background-color: rgb(250, 234, 228);
+    width: auto;
+    height: 950px;
+    padding: 50px;
+    
+}
+.serve{
+    display: flex;
+    
+}
+
+
+.serve h1{
+    font-size: 20px;
+    width: 70%;
+    color: orange;
+    padding: 40px 0px 0px 50px;
+}
+.serve h2{
+    padding: 10px 0px 0px 50px;
+    width: 50%;
+}
+.serve p{
+    padding: 10px 0px 0px 50px;
+    width: 60%;
+    font-size: 18px;
+}
+.google{
+    background-color: blanchedalmond;
+    width: 1300px;
+    height: 250px;
+    border-radius: 20px;
+     margin: 30px;  
+}
+.location{
+    width: 50%;
+    text-align:end;
+    padding: 70px 0px 0px 30px;
+}
+.google p{
+    width: 95%;
+    padding: 10px;
+    
+}
+.mark{
+    
+    display: flex;
+    margin: 30px;
+    gap: 20px;
+    padding-left: 20px;
+}
+.feature-top{
+    display: flex;
+    align-items: center;   
+}
+.early p{
+    width: 200px;
+}
+
+
+
+
+.say{
+   padding: 80px 0px 50px 0px;
+   text-align: center;
+   color: black;
+   
+}
+.lateefchop{
+    display: flex;
+    gap: 20px;
+    justify-content: center;  
+}
+.review{
+    background-color: #fff;
+    width: 300px;
+    height: 200px;
+    padding: 40px;
+    border-radius: 10px;
+    border-left: orange 4px solid;
+    text-align: justify;
+     position: relative;
+}
+.quote{
+    position: absolute;
+    left: 480px;
+    
+}
+.red{
+position: absolute;
+left: 800px;
+
+}
+
+.crispy{
+    background-color: #fff;
+    width: 300px;
+    height: 200px;
+    padding: 40px;
+    border-radius: 10px;
+    border-left: orange 4px solid;
+    text-align: justify;
+     position: relative;
+}
+.tell{
+    position: absolute;
+    right: 210px;
+}
+.best{
+    background-color: #fff;
+    width: 300px;
+    height: 200px;
+    padding: 40px;
+    border-radius: 10px;
+    border-left: orange 4px solid;
+    text-align: justify;
+     position: relative;
+}
+
+
+.lateef{
+    background-color: rgb(65 61 61);
+    height: 300px;
+    
+}
+.chops{
+    display: flex;
+    padding-left: 4px;
+    padding-right: 4px;
+    width: 80%;
+    margin: auto;
+
+    justify-content: space-between;
+
+}
+.footerelement{
+    width: 30%;
+    padding: 30px;
+    color: #fff;
+    
+}
+
+.share{
+    color: #b39a87;
+    width: 400px;
+}
+.delicious{
+    color: #b39a87;
+    
+}
+.hours{
+    color: #fff;
+    
+}
+.mon{
+    color: #b39a87;
+}
+.sun{
+    display: flex;
+    color: #b39a87;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+.sun p{
+    color: orange;
+}
+
+.saturday{
+    color: #b39a87;
+    padding-top: 10px;
+    
+}
+
+.call{
+    color: #b39a87;
+
+}
+.hello{
+    color: #b39a87;
+    padding-top: 10px;
+}
+.camera{
+    padding-top: 10px;
+}
+.orange{
+    color: #b39a87;
+    padding-top: 10px;
+}
+.copy{
+   color: #b39a87;
+   text-align: center;
+   padding: 20px;
+}
+
